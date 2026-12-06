@@ -31,11 +31,10 @@ export default function HomePage() {
           <a target='_blank' rel='noopener' href='https://github.com/TwilightZebby' className='button' style={{color: "white", backgroundColor: "#333333"}}><span className='social-icon'><FontAwesomeIcon icon='fa-brands fa-github' /></span> twilightzebby</a>
           <br />
           {/* <a target='_blank' rel='noopener' href='https://www.twitch.tv/twilightzebby' className='button' style={{color: "white", backgroundColor: "#6441a4"}}><span className='social-icon'><FontAwesomeIcon icon='fa-brands fa-twitch' /></span> @twilightzebby</a> */}
-          <a target='_blank' rel='noopener' href='https://steamcommunity.com/id/TwilightZebby/' className='button' style={{color: "black", backgroundColor: "#adadad"}}><span className='social-icon'><FontAwesomeIcon icon='fa-brands fa-steam' /></span> twilightzebby</a>
           <a target='_blank' rel='noopener' href='https://www.youtube.com/@twilightzebby' className='button' style={{color: "black", backgroundColor: "#fc0032"}}><span className='social-icon'><FontAwesomeIcon icon='fa-brands fa-youtube' /></span> @twilightzebby</a>
           <a target='_blank' rel='noopener' href='https://www.youtube.com/@twilightzebbyvod' className='button' style={{color: "black", backgroundColor: "#fc0032"}}><span className='social-icon'><FontAwesomeIcon icon='fa-brands fa-youtube' /></span> Zebby's Streams</a>
           <br />
-          <a target='_blank' rel='noopener' href='https://www.youtube.com/@twilightzebbyvod' className='button' style={{color: "black", backgroundColor: "#fc0032"}}><span className='social-icon'><FontAwesomeIcon icon='fa-brands fa-youtube' /></span> @twilightzebbyvod</a>
+          <a target='_blank' rel='noopener' href='https://steamcommunity.com/id/TwilightZebby/' className='button' style={{color: "black", backgroundColor: "#adadad"}}><span className='social-icon'><FontAwesomeIcon icon='fa-brands fa-steam' /></span> twilightzebby</a>
           <a target='_blank' rel='noopener' href='https://twilightzebby.tumblr.com/' className='button' style={{color: "white", backgroundColor: "#444444"}}><span className='social-icon'><FontAwesomeIcon icon='fa-brands fa-tumblr' /></span> @twilightzebby</a>
           <br />
           <a target='_blank' rel='noopener' href='mailto:business-twilightzebby@proton.me' className='button' style={{color: "black", backgroundColor: "#34a853"}}><span className='social-icon'><FontAwesomeIcon icon='fa-solid fa-envelope' /></span> business-twilightzebby@proton.me</a>
