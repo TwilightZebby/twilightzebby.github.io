@@ -32,7 +32,7 @@ export default function HomePage() {
           <br />
           {/* <a target='_blank' rel='noopener' href='https://www.twitch.tv/twilightzebby' className='button' style={{color: "white", backgroundColor: "#6441a4"}}><span className='social-icon'><FontAwesomeIcon icon='fa-brands fa-twitch' /></span> @twilightzebby</a> */}
           <a target='_blank' rel='noopener' href='https://www.youtube.com/@twilightzebby' className='button' style={{color: "black", backgroundColor: "#fc0032"}}><span className='social-icon'><FontAwesomeIcon icon='fa-brands fa-youtube' /></span> @twilightzebby</a>
-          <a target='_blank' rel='noopener' href='https://www.youtube.com/@twilightzebbyvod' className='button' style={{color: "black", backgroundColor: "#fc0032"}}><span className='social-icon'><FontAwesomeIcon icon='fa-brands fa-youtube' /></span> Zebby's Streams</a>
+          <a target='_blank' rel='noopener' href='https://www.youtube.com/@twilightzebbystreams' className='button' style={{color: "black", backgroundColor: "#fc0032"}}><span className='social-icon'><FontAwesomeIcon icon='fa-brands fa-youtube' /></span> @twilightzebbystreams</a>
           <br />
           <a target='_blank' rel='noopener' href='https://steamcommunity.com/id/TwilightZebby/' className='button' style={{color: "black", backgroundColor: "#adadad"}}><span className='social-icon'><FontAwesomeIcon icon='fa-brands fa-steam' /></span> twilightzebby</a>
           <a target='_blank' rel='noopener' href='https://twilightzebby.tumblr.com/' className='button' style={{color: "white", backgroundColor: "#444444"}}><span className='social-icon'><FontAwesomeIcon icon='fa-brands fa-tumblr' /></span> @twilightzebby</a>
